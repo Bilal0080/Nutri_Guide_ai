@@ -1,0 +1,7 @@
+{
+  "name": "NutriGuard AI",
+  "description": "An AI-powered malnutrition risk prediction and community resource allocation platform designed for scalable health interventions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
